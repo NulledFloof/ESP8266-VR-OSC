@@ -24,6 +24,11 @@ For other HMDs, you can modify existing cases for the ESP8266.
 ## Firmware Setup
 Using the PlatformIO add-on for Visual Studio Code, import the project folder, and open `main.cpp`
 
+Choose whether you want to use DRV or PWM over IPC.
+- If you're using the Vibration motor module from the Hardware section it'll be PWM.
+<img width="515" height="61" alt="{9F1B9FCF-78DF-4C44-BBE0-252D6B937C92}" src="https://github.com/user-attachments/assets/b1d0c607-c9aa-481c-a8de-f3727d31f2f1" />
+
+
 Configure the AP and the IP of your PC.
 - `ssid` and `password`, will be the name and password of your wifi AP. 
 
